@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.LionheartTim.UniversalLinuxPowerManager</id>
+  <name>Universal Linux Power Manager</name>
+  <summary>Understand Linux power-saving settings in one simple window</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+
+  <description>
+    <p>
+      Universal Linux Power Manager (ULPM) presents supported device and
+      desktop power-saving settings with clear English descriptions and
+      recognizable hardware names.
+    </p>
+    <p>
+      The native edition can configure supported Linux power-saving settings
+      after explicit confirmation. It uses the system's own persistent
+      configuration mechanisms, without requiring ULPM to start at boot.
+    </p>
+    <p>
+      This Flatpak release is a read-only preview. Changes to device power
+      saving, CPU profiles, and system configuration are disabled in the
+      Flatpak because a secure host-side integration is not yet available.
+    </p>
+    <ul>
+      <li>Inspect supported Linux devices and energy-saving information.</li>
+      <li>Explore the simple, English-language graphical interface.</li>
+      <li>View supported CPU profile information when available.</li>
+      <li>See technical details for troubleshooting.</li>
+    </ul>
+    <p>
+      Hardware visibility and supported settings depend on the Linux
+      distribution, desktop environment, drivers, and Flatpak sandbox access.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.LionheartTim.UniversalLinuxPowerManager.desktop</launchable>
+  <url type="homepage">https://github.com/LionheartTim</url>
+  <developer id="io.github.LionheartTim">
+    <name>LionheartTim</name>
+  </developer>
+  <provides>
+    <binary>ulpm</binary>
+  </provides>
+  <releases>
+    <release version="1.0.0" date="2026-11-08">
+      <description>
+        <p>Initial v1.0.0 desktop release and read-only Flatpak preview.</p>
+      </description>
+    </release>
+  </releases>
+</component>

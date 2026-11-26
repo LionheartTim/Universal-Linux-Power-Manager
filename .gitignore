@@ -1,0 +1,34 @@
+
+# Easy-Github-Uploader - local/generated/sensitive files
+.git/
+.venv/
+venv/
+__pycache__/
+.flatpak-builder/
+build/
+build_dir/
+dist/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.tox/
+local-repo*/
+extra info/
+*.pyc
+*.gguf
+*.flatpak
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.p12
+*.pfx
+*.asar
+*.exe
+.env
+.env.*
+id_rsa
+id_ed25519
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.LionheartTim.UniversalLinuxPowerManager</id>
+  <name>Universal Linux Power Manager</name>
+  <summary>Simple power management for Linux devices and desktops</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Proprietary</project_license>
+  <description><p>ULPM shows supported Linux power-saving controls in one window. Changes require user confirmation and use native Linux settings where available.</p></description>
+  <launchable type="desktop-id">io.github.LionheartTim.UniversalLinuxPowerManager.desktop</launchable>
+  <url type="homepage">https://github.com/LionheartTim</url>
+  <developer id="io.github.LionheartTim"><name>LionheartTim</name></developer>
+  <releases><release version="1.0.0" date="2026-11-08"/></releases>
+</component>
